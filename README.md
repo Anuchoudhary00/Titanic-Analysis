@@ -2,7 +2,7 @@
 
 ## 1. Project Title
 
-**Titanic Survival Analysis b**
+**Titanic Survival Analysis **
 
 ---
 
